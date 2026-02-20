@@ -10,4 +10,5 @@
  */
 require_once __DIR__ . '/../../vendor/autoload.php';
 
-\Automattic\Jetpack\Test_Environment::init();
+// Initialize WordPress test environment.
+\Automattic\Jetpack\Test_Environment::init( 'packages-post-media' );
