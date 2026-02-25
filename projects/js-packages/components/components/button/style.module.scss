@@ -1,11 +1,4 @@
 .button {
-	--wp-admin-theme-color: var(--jp-black);
-	--wp-admin-theme-color-darker-10: var(--jp-black-80);
-	--wp-admin-theme-color-darker-20: var(--jp-black-80);
-	// 1.51px to avoid subpixel rendering issues on Firefox/Linux
-	--wp-admin-border-width-focus: 1.51px;
-
-	border-radius: var(--jp-border-radius);
 	justify-content: center;
 	font-weight: 600;
 
